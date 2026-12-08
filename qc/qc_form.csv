@@ -1,9 +1,9 @@
 item,question,answer,evidence,reviewer
-1,Mọi person kể cả trẻ đã có box?,,,
-2,Mọi child_seat kể cả ghế trống đã có box?,,,
-3,Seat đúng seat map và trùng ghế có lý do?,,,
-4,Age có căn cứ và ca nghi trẻ đã can_review?,,,
-5,Belt khớp bằng chứng nhìn thấy?,,,
-6,Item đủ cỡ và không phải bộ phận xe?,,,
-7,Box ôm phần nhìn thấy và occluded đúng?,,,
-8,Đã lưu và export XML đủ thuộc tính?,,,
+1,Mọi person kể cả trẻ đã có box?,yes,"Kết quả rà ảnh tổng hợp có box của đủ 20 ảnh wa01–wa20: sau sửa có 20 person (12 adult, 8 child). wa16/wa19 là túi, đổi thành item. xem report/team/group_report.md và qc/review_log.csv.",Vũ Hoàng Nam (2A202603268; đã xác nhận)
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"Kết quả rà đủ 20 ảnh: 14 child_seat, gồm ghế trống wa06/07, wa16 S5, wa17 S5, wa18 S5, wa20 S3. Ghế có người vẫn gán riêng.",Nguyễn Mạnh Dũng (2A202603197; đã xác nhận)
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"zoe_rear_v1: S3 trái ảnh, S4 giữa, S5 phải; S1/S2 không hiện diện. Box/skeleton chỉ dùng S3/S5; không trùng person cùng seat. Person và child_seat chung seat là hợp lệ. qc/pose_scope.csv nối đủ 10 person/10 skeleton trên 8 ảnh pose.",Hoàng Quốc Mạnh (2A202603219; đã xác nhận)
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"8 child đều có can_review=true trong after. Đã sửa wa08 b2 (cờ) và wa15 b1 (adult thành child + cờ). Age dựa bối cảnh ghế trẻ, không suy theo pixel. qc/review_log.csv lưu bằng chứng kiểm tra trước khi phân công.",Lê Văn Khởi (2A202603290; đã xác nhận)
+5,Belt khớp bằng chứng nhìn thấy?,yes,Rà ảnh gốc/crop: wa08 child S3 và wa15 child S5/adult S3 chọn not_fastened vì không thấy dây chéo trên thân trước quan sát được. wa13 giữ not_fastened với thân trước nhìn thấy. Các ca thiếu căn cứ wa04/wa05/wa19 giữ unknown; không suy fastened từ occluded. Xem qc/review_log.csv.,Vũ Tiến Vinh (2A202603269; đã xác nhận)
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"Sau sửa có 6 item (wa10 x2, wa12, wa13, wa16, wa19), đều vật rời/túi/hộp; cạnh ngắn >20px. wa16 tối đã xem bản tăng sáng cục bộ; giữ item theo ảnh gốc và crop tăng sáng.",Vũ Hoàng Nam (2A202603268; đã xác nhận)
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Đã rà overlay box cả 20 ảnh, giữ bbox theo phần nhìn thấy. Chốt occluded: wa08 child_seat=true, adult=true (ra khung); wa13 child=true (chân ra khung); wa15 child_seat=true. Chuẩn hóa thêm ghế wa06/07 và person wa09 bị biên ảnh cắt. Giữ bbox item wa13 vì phần vượt trái là bóng trên ghế, không phải vật. Xem qc/review_log.csv; quy ước CVAT nguồn ghi trong báo cáo.",Nguyễn Mạnh Dũng (2A202603197; đã xác nhận)
+8,Đã lưu và export XML đủ thuộc tính?,yes,"Người dùng yêu cầu sửa trực tiếp file thay thao tác CVAT. Đã lưu đủ 4 XML theo cấu trúc CVAT for images 1.1; after OMS 20 ảnh, pose 8 ảnh, mỗi skeleton 17 ID, đủ thuộc tính và nối seat; strip meta và kiểm lại tên/kích thước/schema. Re-export từ CVAT trong lượt này. Before và XML nguồn không đổi.",Hoàng Quốc Mạnh (2A202603219; đã xác nhận)

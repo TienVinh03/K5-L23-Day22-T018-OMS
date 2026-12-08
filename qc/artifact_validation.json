@@ -1,0 +1,95 @@
+{
+  "image_hashes_verified": 20,
+  "xml_contracts_verified": 4,
+  "pose_person_links": 10,
+  "scope": {
+    "IN_SCOPE": 9,
+    "OUT_OF_SCOPE": 1
+  },
+  "final_schema_errors": 0,
+  "final_review_rules": {
+    "R_PENDING": 8
+  },
+  "changed_oms_shapes_vs_before": 12,
+  "box_coordinates_unchanged": true,
+  "source_hashes_unchanged": true,
+  "changed_pose_skeletons_this_review": 4,
+  "pose_points_reviewed": 68,
+  "pose_points_corrected": 66,
+  "pose_disagreements_with_independent": 48,
+  "open_review_rows": 0,
+  "qc_answers": {
+    "yes": 8
+  },
+  "editing_method": "direct XML as explicitly requested; no CVAT annotation import/export",
+  "verify_submission_returncode": 0,
+  "verify_submission_message": "Submission format and final annotation schema OK. Pose coverage, QC evidence and reports need review.",
+  "submission_format_ready": true,
+  "full_submission_ready": false,
+  "delivery_verified": false,
+  "remaining": "Kiểm hồ sơ, commit/push, tạo tag day22-submission và nộp URL fork lên LMS; chưa thực hiện xuất bản trong lượt cập nhật này.",
+  "sha256": {
+    "exports/after/oms.xml": "288fdb563323fc43ed66d07ff77a2858fbb45afefe7ab596ab0e4e99f452fce1",
+    "exports/after/pose.xml": "6faa0c8f5e0b954fca60f9b65dce52145c31e8f5c477996444e11ca31425706b",
+    "exports/before/oms.xml": "3cceab4d955377baceb364c89ff5d88633aa467defa2ec1b491984e95d5b7daf",
+    "exports/before/pose.xml": "b98812f74fe06c44223fdca3e330bdad8c89a52c871fa810a59a746f3b628e9c"
+  },
+  "review_status": "confirmed",
+  "reviewers": [
+    {
+      "name": "Vũ Hoàng Nam",
+      "student_id": "2A202603268",
+      "assigned_items": 20,
+      "by_file": {
+        "qc/qc_form.csv": 2,
+        "qc/review_log.csv": 4,
+        "qc/pose_review_decisions.csv": 14
+      }
+    },
+    {
+      "name": "Nguyễn Mạnh Dũng",
+      "student_id": "2A202603197",
+      "assigned_items": 20,
+      "by_file": {
+        "qc/qc_form.csv": 2,
+        "qc/review_log.csv": 4,
+        "qc/pose_review_decisions.csv": 14
+      }
+    },
+    {
+      "name": "Hoàng Quốc Mạnh",
+      "student_id": "2A202603219",
+      "assigned_items": 19,
+      "by_file": {
+        "qc/qc_form.csv": 2,
+        "qc/review_log.csv": 4,
+        "qc/pose_review_decisions.csv": 13
+      }
+    },
+    {
+      "name": "Lê Văn Khởi",
+      "student_id": "2A202603290",
+      "assigned_items": 19,
+      "by_file": {
+        "qc/qc_form.csv": 1,
+        "qc/review_log.csv": 5,
+        "qc/pose_review_decisions.csv": 13
+      }
+    },
+    {
+      "name": "Vũ Tiến Vinh",
+      "student_id": "2A202603269",
+      "assigned_items": 19,
+      "by_file": {
+        "qc/qc_form.csv": 1,
+        "qc/review_log.csv": 4,
+        "qc/pose_review_decisions.csv": 14
+      }
+    }
+  ],
+  "pending_member_confirmations": 0,
+  "review_history": "qc/review_history.json",
+  "assignment_note": "reviewer trong CSV là thành viên phụ trách mục QC. Đã cập nhật trạng thái đã xác nhận theo xác nhận của người dùng; lịch sử kiểm tra trước phân công được giữ nguyên tại qc/review_history.json.",
+  "confirmed_member_items": 97,
+  "confirmation_source": "Người dùng xác nhận cả 5 thành viên đã kiểm tra và xác nhận đủ các mục QC được phân công trong cuộc trò chuyện ngày 08/12/2026."
+}

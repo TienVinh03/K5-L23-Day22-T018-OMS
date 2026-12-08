@@ -1,0 +1,125 @@
+{
+  "hashes": {
+    "exports/after/oms.xml": "288fdb563323fc43ed66d07ff77a2858fbb45afefe7ab596ab0e4e99f452fce1",
+    "exports/after/pose.xml": "6faa0c8f5e0b954fca60f9b65dce52145c31e8f5c477996444e11ca31425706b",
+    "exports/before/oms.xml": "3cceab4d955377baceb364c89ff5d88633aa467defa2ec1b491984e95d5b7daf",
+    "exports/before/pose.xml": "b98812f74fe06c44223fdca3e330bdad8c89a52c871fa810a59a746f3b628e9c",
+    "exports/members/03290/before/oms.xml": "96d6b86fefffd71a81593d1e5306e924b67d4d892dc7b863133e00f17ab1796e",
+    "exports/members/03290/before/pose.xml": "d156f2514e6755149d7c416a9afe40e8c03f2d666443190fa97017815b7e3b41",
+    "exports/members/hoangnam312/before/oms.xml": "0555670eee5bf32b9155cd0d32e9f4017f42e6beae4030cff3b6b6a7e678e6e6",
+    "exports/members/hoangnam312/before/pose.xml": "9d313fc8712287aa91f93d7e5cc778c99cab7497855c8a502022bd94e76d39f3",
+    "exports/members/ngmanhdunggg/before/oms.xml": "18c7e895ca08fb10c67a996281a039be5878df058cc576f3391008e7aea4f456",
+    "exports/members/ngmanhdunggg/before/pose.xml": "43911835bc9531085bce64ffcac61a1488210e2badc4938996999d09f0244f55",
+    "exports/members/quocmanh0502/before/oms.xml": "dba4eb5d9a9fb3cabfbfdf20851a06054b60cddb9c67ee266375799b5962a043",
+    "qc/pack_manifest.jsonl": "145b6a4ffed0505fc166e8195d2d4f654909fda85766f989c6998c0fd5a8c1cf"
+  },
+  "box_count": 40,
+  "pose_count": 10,
+  "scope": [
+    {
+      "image": "d22_wa01.jpg",
+      "seat": "S3",
+      "box_id": "4dd4babc76e23466-b1",
+      "pose_id": "4dd4babc76e23466-p1",
+      "visible": 11,
+      "occluded": 4,
+      "outside": 2,
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wa03.jpg",
+      "seat": "S5",
+      "box_id": "9a8d59567e9aa209-b1",
+      "pose_id": "9a8d59567e9aa209-p2",
+      "visible": 10,
+      "occluded": 5,
+      "outside": 2,
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wa03.jpg",
+      "seat": "S3",
+      "box_id": "9a8d59567e9aa209-b2",
+      "pose_id": "9a8d59567e9aa209-p1",
+      "visible": 9,
+      "occluded": 6,
+      "outside": 2,
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wa04.jpg",
+      "seat": "S3",
+      "box_id": "7fceb871ac636a18-b2",
+      "pose_id": "7fceb871ac636a18-p1",
+      "visible": 15,
+      "occluded": 2,
+      "outside": 0,
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wa05.jpg",
+      "seat": "S3",
+      "box_id": "ccd364e53932983f-b2",
+      "pose_id": "ccd364e53932983f-p1",
+      "visible": 4,
+      "occluded": 2,
+      "outside": 11,
+      "scope": "OUT_OF_SCOPE"
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "seat": "S3",
+      "box_id": "2e0451039b057f52-b2",
+      "pose_id": "2e0451039b057f52-p2",
+      "visible": 9,
+      "occluded": 8,
+      "outside": 0,
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "seat": "S5",
+      "box_id": "2e0451039b057f52-b3",
+      "pose_id": "2e0451039b057f52-p1",
+      "visible": 12,
+      "occluded": 3,
+      "outside": 2,
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wa09.jpg",
+      "seat": "S5",
+      "box_id": "bfbfd55b1e3ce714-b1",
+      "pose_id": "bfbfd55b1e3ce714-p1",
+      "visible": 11,
+      "occluded": 0,
+      "outside": 6,
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "seat": "S3",
+      "box_id": "a227a59d85cedf62-b1",
+      "pose_id": "a227a59d85cedf62-p1",
+      "visible": 11,
+      "occluded": 6,
+      "outside": 0,
+      "scope": "IN_SCOPE"
+    },
+    {
+      "image": "d22_wa20.jpg",
+      "seat": "S5",
+      "box_id": "693a2f20979fcd5f-b1",
+      "pose_id": "693a2f20979fcd5f-p1",
+      "visible": 12,
+      "occluded": 5,
+      "outside": 0,
+      "scope": "IN_SCOPE"
+    }
+  ],
+  "independent_boxes": 14,
+  "unmatched_boxes": 0,
+  "independent_pose_points": 68,
+  "pose_points_disagreeing": 48,
+  "pose_points_needing_review": 0
+}

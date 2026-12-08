@@ -2,24 +2,38 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm: T018 (theo tên fork; chờ nhóm xác nhận).
-- Level: chờ xác nhận L2/L3 theo LMS. Ca sáng: class-a (người dùng đã xác nhận).
+- Tên nhóm: T018. Người dùng xác nhận đã hỏi Coach và tên repo hiện tại hợp lệ (08/12/2026).
+- Level: theo LMS; Coach đã chấp thuận tên fork hiện tại, không cần đổi tên repo. Ca sáng: class-a.
 - Mã gói đề: class-a-student.zip; ảnh d22_wa01.jpg–d22_wa20.jpg.
 - URL fork: https://github.com/TienVinh03/K5-L23-Day22-T018-OMS
 
-Đây là phân công đề xuất cho 5 người, gồm chủ fork và 4 tài khoản trong ảnh Manage access. Chưa phải xác nhận công việc đã hoàn thành. Điền họ tên và MSSV thật trước khi nộp; không dùng GitHub username thay MSSV.
+Nhóm gồm 5 người theo phân công dưới đây. Đã nhận XML lượt đầu của A/B/C và XML độc lập trong thư mục 03290. Người dùng đã bổ sung đủ MSSV cho 5 thành viên; báo cáo đã được đối chiếu theo từng MSSV. Nội dung tổng hợp bằng AI dựa trên tệp thực tế; mỗi người cần đọc và xác nhận đóng góp/QC trước nộp, không dùng GitHub username thay MSSV.
 
 ## Thành viên
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | Hoàng Nam | | A — OMS w01–w05; pose w01, w03, w04, w05; báo cáo cá nhân. GitHub: hoangnam312. |
+| 1 | Vũ Hoàng Nam | 2A202603268 | A — OMS w01–w05; pose w01, w03, w04, w05; báo cáo cá nhân. GitHub: hoangnam312. |
 | 2 | Nguyễn Mạnh Dũng | 2A202603197 | B — OMS w06–w10; pose w08, w09, w13, w20; báo cáo cá nhân. GitHub: ngmanhdunggg. |
 | 3 | Hoàng Quốc Mạnh | 2A202603219 | C — sửa prelabel OMS w11–w20 theo ảnh; phối hợp B để seat của pose khớp box; báo cáo cá nhân. GitHub: quocmanh0502. |
-| 4 | Khởi Văn (chờ họ tên đầy đủ) | | D — gán OMS độc lập w08, w11, w13, w15, w17; pose độc lập w08, w13, w20; bàn giao hai bản cho reviewer; báo cáo cá nhân. GitHub: khoivancw. |
-| 5 | Chủ fork TienVinh03 (chờ họ tên) | 2A202603269 | E — đề xuất trưởng nhóm/reviewer: setup, quyền CVAT, seat map, lưu before, chạy checker, QC 8 mục, review log, tổng hợp after và báo cáo nhóm, kiểm hồ sơ nộp; báo cáo cá nhân. |
+| 4 | Lê Văn Khởi (theo author Git; nhóm rà lại) | 2A202603290 | D — gán OMS độc lập w08, w11, w13, w15, w17; pose độc lập w08, w13, w20; bàn giao hai bản cho reviewer; báo cáo cá nhân. GitHub: khoivancw. |
+| 5 | Vũ Tiến Vinh (TienVinh03) | 2A202603269 | E — đề xuất trưởng nhóm/reviewer: setup, quyền CVAT, seat map, lưu before, chạy checker, QC 8 mục, review log, tổng hợp after và báo cáo nhóm, kiểm hồ sơ nộp; báo cáo cá nhân. |
 
 Giữ các cột của bảng để lệnh tự kiểm đối chiếu MSSV. Nhóm 4 người để trống hàng số 5. Mỗi thành viên nộp một [báo cáo cá nhân](report/team/MSSV_HoTen.md). Trưởng nhóm kiểm danh sách thành viên, báo cáo và tag trước khi nộp.
+
+## Phân công reviewer ngày 08/12/2026
+
+Cột `reviewer` trong ba CSV dưới đây ghi thành viên phụ trách và trạng thái “đã xác nhận”. Người dùng xác nhận ngày 08/12/2026 rằng cả 5 thành viên đã kiểm tra và xác nhận đủ 97 mục được phân công. Trạng thái chung là `confirmed` trong `qc/final_review.json` và `qc/artifact_validation.json`; nguồn kết quả cũ được giữ tại [lịch sử kiểm tra](qc/review_history.json).
+
+| Thành viên | MSSV | Phiếu QC | Review log | Điểm pose | Tổng mục |
+|---|---|---:|---:|---:|---:|
+| Vũ Hoàng Nam | 2A202603268 | 2 | 4 | 14 | 20 |
+| Nguyễn Mạnh Dũng | 2A202603197 | 2 | 4 | 14 | 20 |
+| Hoàng Quốc Mạnh | 2A202603219 | 2 | 4 | 13 | 19 |
+| Lê Văn Khởi | 2A202603290 | 1 | 5 | 13 | 19 |
+| Vũ Tiến Vinh | 2A202603269 | 1 | 4 | 14 | 19 |
+
+Các mục được chia luân phiên theo thứ tự dòng, chênh tối đa một mục tổng cộng. Số mục không đồng nghĩa thời lượng ngang nhau. Khi cập nhật nhãn hoặc quyết định QC sau xác nhận, thành viên phụ trách cần kiểm tra và xác nhận lại mục liên quan.
 
 ## Phạm vi ảnh và cách phối hợp
 
@@ -33,7 +47,7 @@ Giữ các cột của bảng để lệnh tự kiểm đối chiếu MSSV. Nhó
 - D dùng task riêng cho hai lượt gán độc lập. Không mở XML, prelabel hoặc kết quả của người gán lần đầu cho các ảnh gán độc lập trước khi cả hai bên đã export. Giữ bản độc lập cục bộ dưới `work/independent/` cho đến khi cả hai bên hoàn tất export; sau đó có thể bàn giao trong thư mục độc lập theo quy ước bên dưới.
 - E tổng hợp các XML lượt đầu theo tên ảnh, kiểm đủ OMS 20 ảnh/Pose 8 ảnh và lưu thành `exports/before/oms.xml`, `exports/before/pose.xml` trước khi đối chiếu/sửa. Giữ nguyên bản before làm bằng chứng; không tái tạo before từ kết quả đã sửa.
 - Reviewer đối chiếu hai lượt với ảnh gốc, ghi bất đồng và lý do vào `qc/review_log.csv`. Thành viên sửa trong CVAT riêng rồi bàn giao XML after; E tổng hợp thành `exports/after/oms.xml` và `exports/after/pose.xml`. Mọi export dùng CVAT for images 1.1, không kèm ảnh.
-- Mỗi người tự ghi đóng góp thực tế trong báo cáo `<MSSV>_<HoTen>.md`; E tổng hợp đủ 4 mục trong báo cáo nhóm. Mẫu QC đang để trống, phải trả lời bằng kiểm tra thật.
+- Mỗi người tự ghi đóng góp thực tế trong báo cáo `<MSSV>_<HoTen>.md`; E tổng hợp đủ 4 mục trong báo cáo nhóm. Phiếu QC đã có kết quả review theo ảnh và file; các bất đồng được chốt trong qc/review_log.csv và qc/pose_review_decisions.csv.
 
 ## Bàn giao XML qua Git
 
@@ -98,6 +112,14 @@ python -m venv .venv
 - Mỗi người clone cùng fork và làm nhánh riêng; bàn giao vào thư mục riêng theo bảng ở trên để tránh sửa đè. E quản lý 4 XML cuối và file tổng hợp; từng người sửa báo cáo cá nhân của mình.
 - Không commit ảnh lớp, ZIP, prelabel, bản độc lập trong work/, gold hoặc thông tin đăng nhập. Giữ nguyên demo/calibration có sẵn trong starter.
 - Cần đủ: 4 XML before/after, `qc/pack_manifest.jsonl` do install-pack tạo, 2 CSV QC/review, TEAM có MSSV thật, báo cáo nhóm và đúng một báo cáo cho mỗi MSSV.
-- Fork phải public; đối chiếu tên repo với mẫu `K5-<Level>-DAY22-<TenNhom>-OMS` trong [SUBMISSION.md](SUBMISSION.md). Chuỗi `L23` trong tên hiện tại chưa xác nhận được level L2/L3 trên LMS.
+- Tên fork hiện tại đã được Coach chấp thuận theo xác nhận của người dùng ngày 08/12/2026. Giữ tên repo; vẫn phải kiểm fork public và tag nộp cuối.
 - Khi hồ sơ đã được kiểm và nhóm chốt bản nộp, tạo/push tag `day22-submission`. Mỗi người nộp cùng URL fork trên LMS; chỉ gửi thêm SHA nếu LMS yêu cầu. Hạn nộp theo LMS/Coach.
 - Công cụ AI được dùng để đọc đề, giải thích lệnh, thiết lập môi trường và đề xuất phân công; nhãn, bằng chứng QC và quyết định bàn giao do nhóm trực tiếp kiểm trên ảnh và chịu trách nhiệm.
+
+## Tình trạng chuẩn bị ngày 08/12/2026
+
+- Đã có 4 XML before/after, bản độc lập 03290; QC có 8 câu trả lời yes và bằng chứng, review log không còn open ở lượt kiểm tra trước phân công. Đã phân công 97 mục cho 5 thành viên; người dùng xác nhận cả 5 thành viên đã kiểm tra và xác nhận đủ ngày 08/12/2026. Lịch sử kiểm tra lưu tại qc/review_history.json.
+- After sửa thêm tuổi wa15 và lớp túi wa16/wa19; before và toàn bộ XML thành viên được giữ nguyên. Xem báo cáo nhóm và `qc/annotation_audit.json`.
+- Đủ 5 MSSV và đúng một báo cáo cho mỗi người. Nam: `report/team/2A202603268_VuHoangNam.md`; Khởi: `report/team/2A202603290_LeVanKhoi.md`.
+- Đã chốt belt/occluded và 68 ID pose của wa08/13/20 (66 ID có sửa), giữ wa05 OUT_OF_SCOPE có lý do. Người dùng yêu cầu sửa XML trực tiếp, không thao tác CVAT. Đã strip/check/compare; verify-submission đã chạy thành công sau khi bổ sung hai báo cáo theo MSSV.
+- Chưa commit, push, tạo tag hay nộp LMS từ lượt chuẩn bị này. Không coi kiểm cục bộ là đã nộp bài.

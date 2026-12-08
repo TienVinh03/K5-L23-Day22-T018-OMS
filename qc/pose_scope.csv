@@ -1,0 +1,11 @@
+image,seat,box_id,pose_id,visible,occluded,outside,scope
+d22_wa01.jpg,S3,4dd4babc76e23466-b1,4dd4babc76e23466-p1,11,4,2,IN_SCOPE
+d22_wa03.jpg,S5,9a8d59567e9aa209-b1,9a8d59567e9aa209-p2,10,5,2,IN_SCOPE
+d22_wa03.jpg,S3,9a8d59567e9aa209-b2,9a8d59567e9aa209-p1,9,6,2,IN_SCOPE
+d22_wa04.jpg,S3,7fceb871ac636a18-b2,7fceb871ac636a18-p1,15,2,0,IN_SCOPE
+d22_wa05.jpg,S3,ccd364e53932983f-b2,ccd364e53932983f-p1,4,2,11,OUT_OF_SCOPE
+d22_wa08.jpg,S3,2e0451039b057f52-b2,2e0451039b057f52-p2,9,8,0,IN_SCOPE
+d22_wa08.jpg,S5,2e0451039b057f52-b3,2e0451039b057f52-p1,12,3,2,IN_SCOPE
+d22_wa09.jpg,S5,bfbfd55b1e3ce714-b1,bfbfd55b1e3ce714-p1,11,0,6,IN_SCOPE
+d22_wa13.jpg,S3,a227a59d85cedf62-b1,a227a59d85cedf62-p1,11,6,0,IN_SCOPE
+d22_wa20.jpg,S5,693a2f20979fcd5f-b1,693a2f20979fcd5f-p1,12,5,0,IN_SCOPE

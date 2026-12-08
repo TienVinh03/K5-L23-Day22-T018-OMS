@@ -1,0 +1,140 @@
+{
+  "source_hashes_unchanged": true,
+  "oms_changes": [
+    {
+      "image": "d22_wa06.jpg",
+      "box": 1,
+      "attribute": "occluded",
+      "before": "0",
+      "after": "1"
+    },
+    {
+      "image": "d22_wa07.jpg",
+      "box": 1,
+      "attribute": "occluded",
+      "before": "0",
+      "after": "1"
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "box": 1,
+      "attribute": "occluded",
+      "before": "0",
+      "after": "1"
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "box": 2,
+      "attribute": "belt",
+      "before": "unknown",
+      "after": "not_fastened"
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "box": 3,
+      "attribute": "occluded",
+      "before": "0",
+      "after": "1"
+    },
+    {
+      "image": "d22_wa09.jpg",
+      "box": 1,
+      "attribute": "occluded",
+      "before": "0",
+      "after": "1"
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "box": 1,
+      "attribute": "occluded",
+      "before": "0",
+      "after": "1"
+    },
+    {
+      "image": "d22_wa15.jpg",
+      "box": 1,
+      "attribute": "belt",
+      "before": "unknown",
+      "after": "not_fastened"
+    },
+    {
+      "image": "d22_wa15.jpg",
+      "box": 2,
+      "attribute": "occluded",
+      "before": "0",
+      "after": "1"
+    },
+    {
+      "image": "d22_wa15.jpg",
+      "box": 3,
+      "attribute": "belt",
+      "before": "unknown",
+      "after": "not_fastened"
+    }
+  ],
+  "pose_points_reviewed": 68,
+  "pose_points_corrected": 66,
+  "open_review_rows": 0,
+  "editing_method": "direct XML, explicitly requested by user",
+  "cvat_annotations_modified": false,
+  "cvat_roundtrip_performed": false,
+  "note": "CVAT endpoints were inspected read-only before the user selected direct XML editing; no task was modified.",
+  "review_status": "confirmed",
+  "reviewers": [
+    {
+      "name": "Vũ Hoàng Nam",
+      "student_id": "2A202603268",
+      "assigned_items": 20,
+      "by_file": {
+        "qc/qc_form.csv": 2,
+        "qc/review_log.csv": 4,
+        "qc/pose_review_decisions.csv": 14
+      }
+    },
+    {
+      "name": "Nguyễn Mạnh Dũng",
+      "student_id": "2A202603197",
+      "assigned_items": 20,
+      "by_file": {
+        "qc/qc_form.csv": 2,
+        "qc/review_log.csv": 4,
+        "qc/pose_review_decisions.csv": 14
+      }
+    },
+    {
+      "name": "Hoàng Quốc Mạnh",
+      "student_id": "2A202603219",
+      "assigned_items": 19,
+      "by_file": {
+        "qc/qc_form.csv": 2,
+        "qc/review_log.csv": 4,
+        "qc/pose_review_decisions.csv": 13
+      }
+    },
+    {
+      "name": "Lê Văn Khởi",
+      "student_id": "2A202603290",
+      "assigned_items": 19,
+      "by_file": {
+        "qc/qc_form.csv": 1,
+        "qc/review_log.csv": 5,
+        "qc/pose_review_decisions.csv": 13
+      }
+    },
+    {
+      "name": "Vũ Tiến Vinh",
+      "student_id": "2A202603269",
+      "assigned_items": 19,
+      "by_file": {
+        "qc/qc_form.csv": 1,
+        "qc/review_log.csv": 4,
+        "qc/pose_review_decisions.csv": 14
+      }
+    }
+  ],
+  "pending_member_confirmations": 0,
+  "review_history": "qc/review_history.json",
+  "assignment_note": "reviewer trong CSV là thành viên phụ trách mục QC. Đã cập nhật trạng thái đã xác nhận theo xác nhận của người dùng; lịch sử kiểm tra trước phân công được giữ nguyên tại qc/review_history.json.",
+  "confirmed_member_items": 97,
+  "confirmation_source": "Người dùng xác nhận cả 5 thành viên đã kiểm tra và xác nhận đủ các mục QC được phân công trong cuộc trò chuyện ngày 08/12/2026."
+}

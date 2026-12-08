@@ -1,0 +1,15 @@
+image,primary_id,independent_id,iou,differences,status
+d22_wa08.jpg,2e0451039b057f52-b1,2e0451039b057f52-b3,0.971487,{},matched
+d22_wa08.jpg,2e0451039b057f52-b3,2e0451039b057f52-b2,0.968569,{},matched
+d22_wa08.jpg,2e0451039b057f52-b2,2e0451039b057f52-b1,0.948891,{},matched
+d22_wa11.jpg,865da63d190cf090-b1,865da63d190cf090-b2,0.980854,{},matched
+d22_wa11.jpg,865da63d190cf090-b2,865da63d190cf090-b1,0.969434,{},matched
+d22_wa13.jpg,a227a59d85cedf62-b1,a227a59d85cedf62-b3,0.946567,"{""belt"": [""not_fastened"", ""unknown""]}",matched
+d22_wa13.jpg,a227a59d85cedf62-b2,a227a59d85cedf62-b1,0.856429,{},matched
+d22_wa13.jpg,a227a59d85cedf62-b3,a227a59d85cedf62-b2,0.846486,{},matched
+d22_wa15.jpg,74ee075b719f8332-b3,74ee075b719f8332-b3,0.971959,{},matched
+d22_wa15.jpg,74ee075b719f8332-b2,74ee075b719f8332-b2,0.963705,{},matched
+d22_wa15.jpg,74ee075b719f8332-b1,74ee075b719f8332-b1,0.941815,{},matched
+d22_wa17.jpg,1de5b86e08166adf-b2,1de5b86e08166adf-b2,0.971347,{},matched
+d22_wa17.jpg,1de5b86e08166adf-b3,1de5b86e08166adf-b3,0.94028,{},matched
+d22_wa17.jpg,1de5b86e08166adf-b1,1de5b86e08166adf-b1,0.910767,{},matched
