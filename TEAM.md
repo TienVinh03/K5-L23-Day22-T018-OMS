@@ -14,7 +14,7 @@
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
 | 1 | Hoàng Nam | | A — OMS w01–w05; pose w01, w03, w04, w05; báo cáo cá nhân. GitHub: hoangnam312. |
-| 2 | Nguyễn Mạnh Dũng | | B — OMS w06–w10; pose w08, w09, w13, w20; báo cáo cá nhân. GitHub: ngmanhdunggg. |
+| 2 | Nguyễn Mạnh Dũng | 2A202603197 | B — OMS w06–w10; pose w08, w09, w13, w20; báo cáo cá nhân. GitHub: ngmanhdunggg. |
 | 3 | Hoàng Quốc Mạnh | | C — sửa prelabel OMS w11–w20 theo ảnh; phối hợp B để seat của pose khớp box; báo cáo cá nhân. GitHub: quocmanh0502. |
 | 4 | Khởi Văn (chờ họ tên đầy đủ) | | D — gán OMS độc lập w08, w11, w13, w15, w17; pose độc lập w08, w13, w20; bàn giao hai bản cho reviewer; báo cáo cá nhân. GitHub: khoivancw. |
 | 5 | Chủ fork TienVinh03 (chờ họ tên) | 2A202603269 | E — đề xuất trưởng nhóm/reviewer: setup, quyền CVAT, seat map, lưu before, chạy checker, QC 8 mục, review log, tổng hợp after và báo cáo nhóm, kiểm hồ sơ nộp; báo cáo cá nhân. |
